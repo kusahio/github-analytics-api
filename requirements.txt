@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+httpx
+sqlalchemy
+asyncpg
+pandas
+numpy
+pydantic
+pydantic-settings
+alembic
+pytest
+pytest-asyncio
+ruff
+mypy
+python-dotenv
+tenacity
